@@ -1,0 +1,27 @@
+@echo off
+REM ============================================================================
+REM Configuration file for RAS Log Collection Scripts
+REM ============================================================================
+REM
+REM INSTRUCTIONS:
+REM 1. Copy this file to "config.bat" (remove .example extension)
+REM 2. Customize the settings below for your environment
+REM 3. The config.bat file will be automatically loaded by all scripts
+REM
+REM NOTE: config.bat is excluded from git by default (if you use .gitignore)
+REM       This keeps your credentials secure and environment-specific
+REM
+REM ============================================================================
+
+REM BMC IP Address
+set BMC_IP=10.241.76.134
+
+REM BMC Username
+set BMC_USER=admin
+
+REM BMC Password
+set BMC_PASS=admin
+
+REM ============================================================================
+REM End of Configuration
+REM ============================================================================

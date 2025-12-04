@@ -1,0 +1,24 @@
+# RAS Log Collection Toolkit - Git Ignore File
+
+# User-specific configuration (contains credentials)
+config.bat
+
+# Log output directories
+Logs/
+
+# Session logs
+SAC_session.log
+
+# Windows thumbnail cache
+Thumbs.db
+
+# Backup files
+*.bak
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large files (exceed GitHub 100MB limit)
+ffmpeg.exe
